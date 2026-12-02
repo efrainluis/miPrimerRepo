@@ -7,3 +7,7 @@ Mi primer repositorio suopuestamente
 u commit mas desde github
 
 otra modificacion
+
+DESDE POWER SHELL
+
+desde vscode
