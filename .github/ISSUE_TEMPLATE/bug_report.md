@@ -1,7 +1,7 @@
 ---
 name: "🐛 Bug Report"
 
-about: "Reportar un error para ayudarnos a mejorar el proyecto."
+about: "Reportar un error para ayudarnos a mejorar el proyecto. en esta seccion desde vcode"
 
 title: "[BUG] - Descripción corta del error"
 
