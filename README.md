@@ -10,3 +10,7 @@ otra modificacion
 
 DESDE WSL
 ort
+DESDE POWER SHELL
+
+desde vscode
+
